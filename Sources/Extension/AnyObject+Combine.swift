@@ -7,6 +7,7 @@
 
 import Foundation
 import Combine
+import CombineSupplementCore
 
 public extension CombineWrapper where Base: AnyObject {
     

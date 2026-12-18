@@ -8,6 +8,7 @@
 import Foundation
 import Combine
 import ThreadSafe
+import CombineSupplementCore
 
 public protocol AnyCancellableBag: AnyObject {
     

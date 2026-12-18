@@ -8,6 +8,7 @@
 import Foundation
 import Combine
 import ThreadSafe
+import CombineSupplementCore
 
 public struct MainScheduler: Sendable {
     

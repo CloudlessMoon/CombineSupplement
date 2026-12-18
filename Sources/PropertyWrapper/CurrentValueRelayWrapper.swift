@@ -7,6 +7,7 @@
 
 import Foundation
 import Combine
+import CombineSupplementReplay
 
 @propertyWrapper public struct CurrentValueRelayWrapper<Value> {
     
