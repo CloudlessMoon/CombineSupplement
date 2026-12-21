@@ -47,6 +47,18 @@ let package = Package(
     ],
     targets: [
         .target(
+            name: "CombineSupplement",
+            dependencies: [
+                .target(name: "CombineSupplementCore"),
+                .target(name: "CombineSupplementReplay"),
+                .target(name: "CombineSupplementPropertyWrapper"),
+                .target(name: "CombineSupplementCancellable"),
+                .target(name: "CombineSupplementScheduler"),
+                .target(name: "CombineSupplementExtension")
+            ],
+            path: "Sources/CombineSupplement"
+        ),
+        .target(
             name: "CombineSupplementCore",
             dependencies: [
                 .product(name: "ThreadSafe", package: "ThreadSafe")
@@ -90,18 +102,6 @@ let package = Package(
             ],
             path: "Sources/Extension"
         ),
-        .target(
-            name: "CombineSupplement",
-            dependencies: [
-                .target(name: "CombineSupplementCore"),
-                .target(name: "CombineSupplementReplay"),
-                .target(name: "CombineSupplementPropertyWrapper"),
-                .target(name: "CombineSupplementCancellable"),
-                .target(name: "CombineSupplementScheduler"),
-                .target(name: "CombineSupplementExtension")
-            ],
-            path: "Sources/CombineSupplement"
-        )
     ],
     swiftLanguageModes: [.v5]
 )
