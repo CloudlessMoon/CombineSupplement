@@ -19,27 +19,25 @@ let package = Package(
         ),
         .library(
             name: "CombineSupplementReplay",
-            targets: ["CombineSupplementCore", "CombineSupplementReplay"]
+            targets: ["CombineSupplementReplay"]
         ),
         .library(
             name: "CombineSupplementPropertyWrapper",
             targets: [
-                "CombineSupplementCore",
-                "CombineSupplementReplay",
                 "CombineSupplementPropertyWrapper"
             ]
         ),
         .library(
             name: "CombineSupplementCancellable",
-            targets: ["CombineSupplementCore", "CombineSupplementCancellable"]
+            targets: ["CombineSupplementCancellable"]
         ),
         .library(
             name: "CombineSupplementScheduler",
-            targets: ["CombineSupplementCore", "CombineSupplementScheduler"]
+            targets: ["CombineSupplementScheduler"]
         ),
         .library(
             name: "CombineSupplementExtension",
-            targets: ["CombineSupplementCore", "CombineSupplementExtension"]
+            targets: ["CombineSupplementExtension"]
         )
     ],
     dependencies: [
