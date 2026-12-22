@@ -7,6 +7,7 @@
 
 import UIKit
 import CombineSupplement
+import CombineSupplementPropertyWrapper
 
 class ExampleView: UIView {
     

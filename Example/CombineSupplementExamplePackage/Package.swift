@@ -17,7 +17,10 @@ let package = Package(
     ],
     targets: [
         .target(name: "Default", dependencies: [
-            .product(name: "CombineSupplement", package: "CombineSupplement")
+            .product(name: "CombineSupplement", package: "CombineSupplement"),
+            .product(name: "CombineSupplementPropertyWrapper", package: "CombineSupplement"),
+            .product(name: "CombineSupplementCancellable", package: "CombineSupplement"),
+            .product(name: "CombineSupplementScheduler", package: "CombineSupplement")
         ]),
         .target(
             name: "Debug",

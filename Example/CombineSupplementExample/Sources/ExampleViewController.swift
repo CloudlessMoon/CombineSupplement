@@ -8,6 +8,9 @@
 import UIKit
 import Combine
 import CombineSupplement
+import CombineSupplementCancellable
+import CombineSupplementPropertyWrapper
+import CombineSupplementScheduler
 
 class ExampleViewController: UIViewController {
     

@@ -49,14 +49,9 @@ let package = Package(
         .target(
             name: "CombineSupplement",
             dependencies: [
-                .target(name: "CombineSupplementCore"),
-                .target(name: "CombineSupplementReplay"),
-                .target(name: "CombineSupplementPropertyWrapper"),
-                .target(name: "CombineSupplementCancellable"),
-                .target(name: "CombineSupplementScheduler"),
-                .target(name: "CombineSupplementExtension")
+                .target(name: "CombineSupplementCore")
             ],
-            path: "Sources/CombineSupplement"
+            path: "Sources/Umbrella"
         ),
         .target(
             name: "CombineSupplementCore",
@@ -75,6 +70,7 @@ let package = Package(
         .target(
             name: "CombineSupplementPropertyWrapper",
             dependencies: [
+                .target(name: "CombineSupplementCore"),
                 .target(name: "CombineSupplementReplay")
             ],
             path: "Sources/PropertyWrapper"
