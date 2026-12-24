@@ -41,7 +41,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/CloudlessMoon/ThreadSafe", .upToNextMajor(from: "3.0.0"))
+        .package(url: "https://github.com/CloudlessMoon/ThreadSafe", .upToNextMajor(from: "3.0.00000"))
     ],
     targets: [
         .target(
